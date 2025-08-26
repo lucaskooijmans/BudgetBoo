@@ -1,0 +1,57 @@
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Variants */
+.card--default {
+  border: 1px solid #e9ecef;
+}
+
+.card--elevated {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card--elevated:hover {
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card--outlined {
+  border: 2px solid #007bff;
+  box-shadow: none;
+}
+
+.card--success {
+  border-left: 4px solid #28a745;
+}
+
+.card--warning {
+  border-left: 4px solid #ffc107;
+}
+
+.card--danger {
+  border-left: 4px solid #dc3545;
+}
+
+/* Padding */
+.card--small {
+  padding: 0.75rem;
+}
+
+.card--medium {
+  padding: 1.5rem;
+}
+
+.card--large {
+  padding: 2rem;
+}
+
+.card--none {
+  padding: 0;
+}

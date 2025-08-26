@@ -1,0 +1,59 @@
+.charts__empty {
+  text-align: center;
+  padding: 3rem;
+}
+
+.charts__empty-content h3 {
+  margin: 0 0 1rem 0;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.charts__empty-content p {
+  margin: 0;
+  color: #6c757d;
+  font-size: 1rem;
+}
+
+.charts__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.charts__card {
+  min-height: 400px;
+}
+
+.charts__card--wide {
+  grid-column: 1 / -1;
+}
+
+.charts__card h3 {
+  margin: 0 0 1.5rem 0;
+  color: #333;
+  font-size: 1.25rem;
+  text-align: center;
+}
+
+.charts__container {
+  position: relative;
+  height: 300px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .charts__grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .charts__card {
+    min-height: 300px;
+  }
+  
+  .charts__container {
+    height: 250px;
+  }
+}
